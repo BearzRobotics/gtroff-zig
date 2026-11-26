@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! One regression test for each bug fixed after the 0.5.0 audit.
 
 const std = @import("std");

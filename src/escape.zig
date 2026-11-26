@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! roff escape sequences: fonts, special characters, strings, size changes.
 //!
 //! `segments` turns one line of roff text into runs of plain UTF-8 text, each

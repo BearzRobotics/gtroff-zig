@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! The man(7) writer and comment round trips.
 
 const std = @import("std");

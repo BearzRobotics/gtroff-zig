@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! Fuzz tests: pages put together from roff, mdoc and Markdown pieces, mixed
 //! with raw bytes, go through both readers, the renderers and `writeMan`.
 //!

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! Writes an md-zig tree as a man(7) page, so a document read from Markdown
 //! (or edited after reading a man page) can be saved as roff.
 //!

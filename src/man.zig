@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! Reader for man(7) pages. Builds an md-zig tree:
 //!
 //!   .TH            heading level 1        .SH / .SS     heading level 2 / 3

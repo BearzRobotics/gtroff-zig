@@ -84,4 +84,12 @@ and what is lost, and `docs/decisions/` for the reasoning.
 Tests: `zig build test`, which includes a quick fuzz pass over fixed seeds. A
 longer coverage guided search: `zig build test --fuzz=100K -Doptimize=ReleaseSafe`
 (see `src/fuzz_tests.zig`).
-License: MIT.
+
+## License
+
+Copyright (c) 2026 Dakota James Owen Keeler.
+
+gtroff-zig is free software under the GNU Library General Public License, version 2
+or (at your option) any later version (`LGPL-2.0-or-later`). It comes with no
+warranty. See `LICENSE`. Releases made before this change were published
+under the MIT License.

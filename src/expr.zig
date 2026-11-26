@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! roff numeric expressions, as used by `.nr` and `.if`/`.ie`.
 //!
 //! Operators `+ - * / %` and the comparisons `< > <= >= = ==` and the logical
