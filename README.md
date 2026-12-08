@@ -62,7 +62,7 @@ try doc.writeHtmlOptions(gpa, writer, .{ .safe = true });
 
 ## Using it
 
-Add it to a project with `zig fetch --save https://github.com/BearzRobotics/gtroff-zig/releases/download/v0.6.1/gtroff-0.6.1.tar.gz`
+Add it to a project with `zig fetch --save https://github.com/BearzRobotics/gtroff-zig/releases/download/v0.7.0/gtroff-0.7.0.tar.gz`
 and import the `gtroff` module.
 
 **C interface (experimental, unstable):** `include/gtroff.h` and `zig build c-api`
@@ -89,7 +89,10 @@ longer coverage guided search: `zig build test --fuzz=100K -Doptimize=ReleaseSaf
 
 Copyright (c) 2026 Dakota James Owen Keeler.
 
-gtroff-zig is free software under the GNU Library General Public License, version 2
-or (at your option) any later version (`LGPL-2.0-or-later`). It comes with no
-warranty. See `LICENSE`. Releases made before this change were published
-under the MIT License.
+gtroff-zig is free software under the GNU Lesser General Public License, version
+2.1 or (at your option) any later version, with the Simple Library Usage
+Exception (`LGPL-2.1-or-later WITH Simple-Library-Usage-exception`).
+The exception lets you link it, also statically, into a program under terms of
+your choice, if you give prominent notice that the program uses gtroff-zig, and
+include its copyright notice among any the program displays. It comes with no
+warranty. See `LICENSE`. Releases made before this change were published under the MIT License.

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! Reader for BSD mdoc(7) pages. Builds the same md-zig tree as `man.zig`.
 //!
 //! mdoc is a semantic macro language: `.Fl a` is "a flag", not "bold". The

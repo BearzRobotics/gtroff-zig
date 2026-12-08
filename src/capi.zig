@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! Optional C interface (see include/gtroff.h). EXPERIMENTAL: no stability promise.
 //! Adapts the native API to C types only; the native API does not depend on it.
 

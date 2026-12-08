@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! gtroff-zig: reads roff manual pages (man(7), later mdoc(7)) into an
 //! md-zig tree, so one renderer can show Markdown and man pages alike.
 //!
