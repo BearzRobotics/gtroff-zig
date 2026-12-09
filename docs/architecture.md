@@ -115,7 +115,7 @@ md-zig's `writeHtmlOptions` with `.safe = true` for HTML from untrusted pages
 
 A table without a header row (all mdoc column lists, and some tbl tables) is
 written to HTML with a closing `</tbody>` that has no opening tag. This is a bug
-in md-zig 0.7.0's HTML renderer, not in gtroff-zig.
+in md-zig 0.8.0's HTML renderer, not in gtroff-zig.
 
 ## Section layout
 

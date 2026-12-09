@@ -2,7 +2,7 @@
 
 Reads roff manual pages into an [md-zig](https://github.com/BearzRobotics/md-zig)
 tree, so one renderer ([dkman](https://github.com/BearzRobotics/dkman)) can show
-Markdown documents and man pages the same way. Zig 0.17.1; md-zig 0.7.0 is the only dependency.
+Markdown documents and man pages the same way. Zig 0.17.1; md-zig 0.8.0 is the only dependency.
 
 Status:
 
@@ -57,12 +57,12 @@ try doc.writeHtmlOptions(gpa, writer, .{ .safe = true });
 
 - **md-zig bug (not fixed here):** HTML for a table without a header row (every
   mdoc `.Bl -column` list, and some tbl tables) has a closing `</tbody>` with no
-  opening `<tbody>`. The cause is in md-zig 0.7.0's HTML renderer (`row` in
+  opening `<tbody>`. The cause is in md-zig 0.8.0's HTML renderer (`row` in
   `src/html.zig`) and has to be fixed there.
 
 ## Using it
 
-Add it to a project with `zig fetch --save https://github.com/BearzRobotics/gtroff-zig/releases/download/v0.7.0/gtroff-0.7.0.tar.gz`
+Add it to a project with `zig fetch --save https://github.com/BearzRobotics/gtroff-zig/releases/download/v0.7.1/gtroff-0.7.1.tar.gz`
 and import the `gtroff` module.
 
 **C interface (experimental, unstable):** `include/gtroff.h` and `zig build c-api`

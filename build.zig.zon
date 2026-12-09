@@ -1,12 +1,12 @@
 .{
     .name = .gtroff,
     .fingerprint = 0xbdaa3408b5b14bee,
-    .version = "0.7.0",
+    .version = "0.7.1",
     .minimum_zig_version = "0.17.1",
     .dependencies = .{
         .md = .{
-            .url = "https://github.com/BearzRobotics/md-zig/releases/download/v0.7.0/md-0.7.0.tar.gz",
-            .hash = "md-0.7.0-V1LLYRXZCgDaqnATViqNTDaS-x7v1smSSvyRs9N66qGz",
+            .url = "https://github.com/BearzRobotics/md-zig/releases/download/v0.8.0/md-0.8.0.tar.gz",
+            .hash = "md-0.8.0-V1LLYTZQCwCzjY-Ny3ubjdlnkLiXtVd453VsByZMnGjx",
         },
     },
     .paths = .{ "build.zig", "build.zig.zon", "src", "include", "ai", "docs", "test", "notes", "LICENSE", "README.md" },
